@@ -1,0 +1,5 @@
+/input/*.csv
+!/input/*.example.csv
+/output/
+.Rhistory
+.Rproj.user/
