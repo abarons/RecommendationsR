@@ -9,7 +9,7 @@ previewing suggestions, and exporting results. It uses `arules`, `shiny`, and
 
 ## Example
 
-![image info](./screenshots/CaptureMBA.png)
+![image info](./screenshots/CaptureMBA.PNG)
 
 ## Data format
 
