@@ -7,6 +7,10 @@ product recommendations, with a Shiny interface for configuring training,
 previewing suggestions, and exporting results. It uses `arules`, `shiny`, and
 `bslib`.
 
+## Example
+
+![image info](./screenshots/CaptureMBA.png)
+
 ## Data format
 
 The default CSV file is `Recommendations/input/customer_items.csv` and must
